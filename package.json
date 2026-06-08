@@ -18,12 +18,12 @@
     "node": ">=22.2.0"
   },
   "dependencies": {
-    "@devvit/start": "0.13.0",
-    "@devvit/web": "0.13.0",
+    "@devvit/start": "0.13.2",
+    "@devvit/web": "0.13.2",
     "@fontsource-variable/inter": "^5.2.8",
     "@hono/node-server": "2.0.3",
     "clsx": "^2.1.1",
-    "devvit": "0.13.0",
+    "devvit": "0.13.2",
     "hono": "4.12.21",
     "lucide-react": "^1.16.0",
     "radix-ui": "^1.4.3",
